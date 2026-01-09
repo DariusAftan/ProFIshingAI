@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ProFishing - Produse de pescuit sportiv. Descoperă gama completă de lansete, mulinete, fire și accesorii.">
+    <title>Produse - ProFishing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.png" alt="ProFishing Logo">
+                <h1>ProFishing</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="produse.html">Produse</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cosul-meu.html">Cosul Meu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sectiune Filtre -->
+        <section class="filtre-container">
+            <h2>Filtreaza Produsele</h2>
+            <div class="filtre-grid">
+                <div class="filtru-group">
+                    <label for="categorie-filtru">Categorie:</label>
+                    <select id="categorie-filtru">
+                        <option value="toate">Toate Categoriile</option>
+                        <option value="lansete">Lansete</option>
+                        <option value="mulinete">Mulinete</option>
+                        <option value="fire">Fire de pescuit</option>
+                        <option value="carlige">Carlige si accesorii</option>
+                        <option value="nade">Nade si momeli</option>
+                        <option value="pachete">Pachete incepatori</option>
+                        <option value="scaune">Scaune si suporturi</option>
+                    </select>
+                </div>
+
+                <div class="filtru-group">
+                    <label for="pret-min">Pret Minim: <span id="valoare-pret-min">0</span> RON</label>
+                    <input type="range" id="pret-min" min="0" max="1000" value="0" step="10">
+                </div>
+
+                <div class="filtru-group">
+                    <label for="pret-max">Pret Maxim: <span id="valoare-pret-max">1000</span> RON</label>
+                    <input type="range" id="pret-max" min="0" max="1000" value="1000" step="10">
+                </div>
+
+                <div class="filtru-group">
+                    <button id="btn-reset-filtre" class="btn-reset">Reseteaza Filtrele</button>
+                </div>
+            </div>
+            <p id="contor-produse" class="contor-produse"></p>
+        </section>
+
+        <section class="produse-page">
+            <h1>Produsele Noastre</h1>
+
+            <!-- Categoria Lansete -->
+            <section class="categorie-produse">
+                <h2>Lansete</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/lanseta1.png" alt="Lanseta 1">
+                        <h3>Lanseta Profesionala Carbon</h3>
+                        <p class="pret">299 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/lanseta2.png" alt="Lanseta 2">
+                        <h3>Lanseta Telescopica</h3>
+                        <p class="pret">189 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/lanseta3.png" alt="Lanseta 3">
+                        <h3>Lanseta Spinning Premium</h3>
+                        <p class="pret">349 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/lanseta4.png" alt="Lanseta 4">
+                        <h3>Lanseta Feeder Expert</h3>
+                        <p class="pret">279 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Mulinete -->
+            <section class="categorie-produse">
+                <h2>Mulinete</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/mulineta1.png" alt="Mulineta 1">
+                        <h3>Mulineta Spinning 3000</h3>
+                        <p class="pret">199 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/mulineta2.png" alt="Mulineta 2">
+                        <h3>Mulineta Feeder 4000</h3>
+                        <p class="pret">249 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/mulineta3.png" alt="Mulineta 3">
+                        <h3>Mulineta Carp 5000</h3>
+                        <p class="pret">299 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/mulineta4.png" alt="Mulineta 4">
+                        <h3>Mulineta Compact 2500</h3>
+                        <p class="pret">179 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Fire de pescuit -->
+            <section class="categorie-produse">
+                <h2>Fire de pescuit</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/fir1.png" alt="Fir 1">
+                        <h3>Fir Monofilament 0.25mm</h3>
+                        <p class="pret">45 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/fir2.png" alt="Fir 2">
+                        <h3>Fir Impletit 0.18mm</h3>
+                        <p class="pret">89 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/fir3.png" alt="Fir 3">
+                        <h3>Fir Fluorocarbon 0.22mm</h3>
+                        <p class="pret">65 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/fir4.png" alt="Fir 4">
+                        <h3>Fir Carp 0.30mm</h3>
+                        <p class="pret">55 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Carlige si accesorii -->
+            <section class="categorie-produse">
+                <h2>Carlige si accesorii</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/carlig1.png" alt="Carlig 1">
+                        <h3>Set Carlige Universale</h3>
+                        <p class="pret">25 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/carlig2.png" alt="Carlig 2">
+                        <h3>Carlige Carp Premium</h3>
+                        <p class="pret">35 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/accesoriu1.png" alt="Accesoriu 1">
+                        <h3>Kit Accesorii Montaje</h3>
+                        <p class="pret">49 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/accesoriu2.png" alt="Accesoriu 2">
+                        <h3>Set Plumbi Diverse</h3>
+                        <p class="pret">39 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Nade si momeli -->
+            <section class="categorie-produse">
+                <h2>Nade si momeli</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/nada1.png" alt="Nada 1">
+                        <h3>Nada Artificiala Wobbler</h3>
+                        <p class="pret">29 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/nada2.png" alt="Nada 2">
+                        <h3>Nada Rotativa Spinner</h3>
+                        <p class="pret">19 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/momeala1.png" alt="Momeala 1">
+                        <h3>Momeala Siliconica Set</h3>
+                        <p class="pret">35 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/momeala2.png" alt="Momeala 2">
+                        <h3>Boilies Mix Arome</h3>
+                        <p class="pret">45 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Pachete incepatori -->
+            <section class="categorie-produse">
+                <h2>Pachete incepatori</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/pachet1.jpg" alt="Pachet 1">
+                        <h3>Pachet Start Spinning</h3>
+                        <p class="pret">399 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/pachet2.jpg" alt="Pachet 2">
+                        <h3>Pachet Complet Feeder</h3>
+                        <p class="pret">449 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/pachet3.jpg" alt="Pachet 3">
+                        <h3>Pachet Junior Pescuit</h3>
+                        <p class="pret">299 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/pachet4.jpg" alt="Pachet 4">
+                        <h3>Pachet Carp Starter</h3>
+                        <p class="pret">549 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoria Scaune si suporturi -->
+            <section class="categorie-produse">
+                <h2>Scaune si suporturi</h2>
+                <div class="produse-grid">
+                    <article class="produs-card">
+                        <img src="images/produse/scaun1.png" alt="Scaun 1">
+                        <h3>Scaun Pescuit Pliabil</h3>
+                        <p class="pret">149 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/scaun2.png" alt="Scaun 2">
+                        <h3>Scaun Confort Premium</h3>
+                        <p class="pret">249 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/suport1.png" alt="Suport 1">
+                        <h3>Suport Lansete Triplu</h3>
+                        <p class="pret">89 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+
+                    <article class="produs-card">
+                        <img src="images/produse/suport2.png" alt="Suport 2">
+                        <h3>Rod Pod Profesional</h3>
+                        <p class="pret">199 RON</p>
+                        <button class="btn-adauga">Adauga in cos</button>
+                    </article>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ProFishing</h3>
+                <p>Magazin de articole pentru pescuit sportiv.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: contact@profishing.ro</p>
+                <p>Telefon: +40 123 456 789</p>
+            </div>
+            <div class="footer-section">
+                <h4>Adresa</h4>
+                <p>Str. Pescuitului Nr. 123</p>
+                <p>Bucuresti, Romania</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2026 ProFishing. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

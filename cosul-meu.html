@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cosul tau de cumparaturi - ProFishing">
+    <title>Cosul Meu - ProFishing</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                 <img src="images/logo.png" alt="ProFishing Logo">
+                 <h1>ProFishing</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="produse.html">Produse</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cos.html">Cosul Meu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cos-page">
+            <h1>Cosul Meu</h1>
+
+            <div class="cos-container">
+                <!-- Lista produse din cos -->
+                <div class="cos-produse">
+                    <div class="cos-gol" id="cos-gol">
+                        <p>Cosul tau este gol!</p>
+                        <a href="produse.html" class="btn-continua">Continua cumparaturile</a>
+                    </div>
+
+                    <!-- Produsele vor fi adaugate aici dinamic cu JavaScript -->
+                    <div class="produse-lista" id="produse-lista" style="display: none;">
+                        <!-- Exemplu produs (va fi generat dinamic) -->
+                        <!-- 
+                        <div class="cos-produs-item" data-id="1">
+                            <img src="images/produse/lanseta1.jpg" alt="Produs">
+                            <div class="produs-detalii">
+                                <h3>Nume Produs</h3>
+                                <p class="pret-unitar">299 RON</p>
+                            </div>
+                            <div class="produs-cantitate">
+                                <button class="btn-minus">-</button>
+                                <input type="number" value="1" min="1" class="cantitate-input">
+                                <button class="btn-plus">+</button>
+                            </div>
+                            <div class="produs-total">
+                                <p class="pret-total">299 RON</p>
+                            </div>
+                            <button class="btn-sterge">×</button>
+                        </div>
+                        -->
+                    </div>
+                </div>
+
+                <!-- Sumar comanda -->
+                <div class="cos-sumar">
+                    <h2>Sumar Comanda</h2>
+                    
+                    <div class="sumar-linie">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">0 RON</span>
+                    </div>
+
+                    <div class="sumar-linie">
+                        <span>Transport:</span>
+                        <span id="transport">0 RON</span>
+                    </div>
+
+                    <div class="sumar-separator"></div>
+
+                    <div class="sumar-linie total">
+                        <span>Total:</span>
+                        <span id="total">0 RON</span>
+                    </div>
+
+                    <div class="sumar-butoane">
+                        <button class="btn-goleste" id="btn-goleste">Goleste cosul</button>
+                        <button class="btn-finalizeaza" id="btn-finalizeaza">Finalizeaza comanda</button>
+                    </div>
+
+                    <div class="info-transport">
+                        <p><strong>Transport gratuit</strong> pentru comenzi peste 500 RON!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ProFishing</h3>
+                <p>Magazin de articole pentru pescuit sportiv.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: contact@profishing.ro</p>
+                <p>Telefon: +40 123 456 789</p>
+            </div>
+            <div class="footer-section">
+                <h4>Adresa</h4>
+                <p>Str. Pescuitului Nr. 123</p>
+                <p>Bucuresti, Romania</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2026 ProFishing. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
